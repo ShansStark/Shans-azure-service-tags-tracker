@@ -1,105 +1,14 @@
 {
-  "last_updated": "2026-11-30T07:41:39.815350+00:00",
+  "last_updated": "2026-12-07T07:36:30.383304+00:00",
   "total_services": 3398,
   "total_ip_ranges": 112580,
-  "changes_this_week": 52,
-  "ip_changes": 52,
+  "changes_this_week": 0,
+  "ip_changes": 0,
   "service_additions": 0,
   "service_removals": 0,
-  "regional_changes": {
-    "": 4,
-    "malaysiawest": 2,
-    "australiacentral2": 1,
-    "australiacentral": 1,
-    "australiaeast": 1,
-    "australiasoutheast": 1,
-    "austriaeast": 1,
-    "belgiumcentral": 1,
-    "brazilsouth": 1,
-    "brazilse": 1,
-    "canadacentral": 1,
-    "canadaeast": 1,
-    "centralindia": 1,
-    "centralus": 1,
-    "chilec": 1,
-    "denmarkeast": 1,
-    "eastus2": 1,
-    "eastus3": 1,
-    "eastus": 1,
-    "centralfrance": 1,
-    "germanyn": 1,
-    "germanywc": 1,
-    "indonesiacentral": 1,
-    "italynorth": 1,
-    "japaneast": 1,
-    "japanwest": 1,
-    "koreacentral": 1,
-    "koreasouth": 1,
-    "malaysiasouth": 1,
-    "northcentralus": 1,
-    "northeurope": 1,
-    "polandcentral": 1,
-    "southcentralus2": 1,
-    "southcentralus": 1,
-    "southindia": 1,
-    "southeastasia": 1,
-    "southeastus": 1,
-    "spaincentral": 1,
-    "swedencentral": 1,
-    "switzerlandn": 1,
-    "switzerlandw": 1,
-    "uaenorth": 1,
-    "uksouth": 1,
-    "ukwest": 1,
-    "westcentralus": 1,
-    "westeurope": 1,
-    "westus2": 1,
-    "westus3": 1
-  },
-  "top_active_services": [
-    {
-      "service": "AzureCloud",
-      "change_count": 3488
-    },
-    {
-      "service": "AzureCloud.eastus",
-      "change_count": 214
-    },
-    {
-      "service": "AzureCloud.northeurope",
-      "change_count": 212
-    },
-    {
-      "service": "AzureCloud.eastus2",
-      "change_count": 130
-    },
-    {
-      "service": "AzureCloud.centralus",
-      "change_count": 100
-    },
-    {
-      "service": "AzureCloud.swedencentral",
-      "change_count": 93
-    },
-    {
-      "service": "AzureCloud.southcentralus",
-      "change_count": 92
-    },
-    {
-      "service": "AzureCloud.westeurope",
-      "change_count": 90
-    },
-    {
-      "service": "AzureCloud.belgiumcentral",
-      "change_count": 88
-    },
-    {
-      "service": "AzureCloud.southeastasia",
-      "change_count": 85
-    }
-  ],
+  "regional_changes": {},
+  "top_active_services": [],
   "available_dates": [
-    "2026-09-07",
     "2026-09-14",
     "2026-09-21",
     "2026-09-28",
@@ -110,6 +19,7 @@
     "2026-11-02",
     "2026-11-09",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-30"
   ]
 }
