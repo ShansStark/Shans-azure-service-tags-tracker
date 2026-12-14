@@ -1,15 +1,134 @@
 {
-  "last_updated": "2026-12-07T07:36:30.383304+00:00",
+  "last_updated": "2026-12-14T13:36:05.585997+00:00",
   "total_services": 3398,
-  "total_ip_ranges": 112580,
-  "changes_this_week": 0,
-  "ip_changes": 0,
+  "total_ip_ranges": 104009,
+  "changes_this_week": 93,
+  "ip_changes": 93,
   "service_additions": 0,
   "service_removals": 0,
-  "regional_changes": {},
-  "top_active_services": [],
+  "regional_changes": {
+    "": 6,
+    "eastus3": 2,
+    "northcentralus": 2,
+    "westcentralus": 2,
+    "westus": 2,
+    "westus3": 2,
+    "saudiarabiaeast": 2,
+    "koreacentral": 3,
+    "koreasouth": 3,
+    "australiacentral2": 1,
+    "australiacentral": 1,
+    "australiaeast": 1,
+    "australiasoutheast": 1,
+    "austriaeast": 1,
+    "belgiumcentral": 1,
+    "brazilsouth": 1,
+    "brazilse": 1,
+    "canadacentral": 1,
+    "canadaeast": 1,
+    "centralindia": 1,
+    "centraluseuap": 1,
+    "centralus": 1,
+    "chilec": 1,
+    "denmarkeast": 1,
+    "eastasia": 1,
+    "eastus2euap": 1,
+    "eastus2": 1,
+    "usstagee": 1,
+    "eastus": 1,
+    "centralfrance": 1,
+    "southfrance": 1,
+    "germanyn": 1,
+    "germanywc": 1,
+    "indiasouthcentral": 1,
+    "indonesiacentral": 1,
+    "israelcentral": 1,
+    "israelnorthwest": 1,
+    "italynorth": 1,
+    "japaneast": 1,
+    "japanwest": 1,
+    "jioindiacentral": 1,
+    "jioindiawest": 1,
+    "malaysiasouth": 1,
+    "malaysiawest": 1,
+    "mexicocentral": 1,
+    "newzealandnorth": 1,
+    "northeurope": 1,
+    "northeastus5": 1,
+    "norwaye": 1,
+    "norwayw": 1,
+    "polandcentral": 1,
+    "qatarcentral": 1,
+    "southafricanorth": 1,
+    "southafricawest": 1,
+    "southcentralus2": 1,
+    "usstagec": 1,
+    "southcentralus": 1,
+    "southindia": 1,
+    "southeastasia3": 1,
+    "southeastasia": 1,
+    "southeastus3": 1,
+    "southeastus5": 1,
+    "southeastus": 1,
+    "southwestus": 1,
+    "spaincentral": 1,
+    "swedencentral": 1,
+    "swedensouth": 1,
+    "switzerlandn": 1,
+    "switzerlandw": 1,
+    "taiwannorth": 1,
+    "taiwannorthwest": 1,
+    "uaecentral": 1,
+    "uaenorth": 1,
+    "uksouth": 1,
+    "ukwest": 1,
+    "westeurope": 1,
+    "westindia": 1,
+    "westus2": 1
+  },
+  "top_active_services": [
+    {
+      "service": "AzureCloud",
+      "change_count": 7822
+    },
+    {
+      "service": "AzureCloud.westeurope",
+      "change_count": 444
+    },
+    {
+      "service": "AzureCloud.eastus",
+      "change_count": 418
+    },
+    {
+      "service": "AzureCloud.uksouth",
+      "change_count": 390
+    },
+    {
+      "service": "AzureCloud.northeurope",
+      "change_count": 317
+    },
+    {
+      "service": "AzureCloud.eastus2",
+      "change_count": 263
+    },
+    {
+      "service": "AzureCloud.southcentralus",
+      "change_count": 175
+    },
+    {
+      "service": "AzureCloud.eastasia",
+      "change_count": 158
+    },
+    {
+      "service": "AzureCloud.australiaeast",
+      "change_count": 155
+    },
+    {
+      "service": "AzureCloud.australiasoutheast",
+      "change_count": 154
+    }
+  ],
   "available_dates": [
-    "2026-09-14",
     "2026-09-21",
     "2026-09-28",
     "2026-10-05",
@@ -20,6 +139,7 @@
     "2026-11-09",
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
   ]
 }
